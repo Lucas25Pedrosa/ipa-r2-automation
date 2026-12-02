@@ -719,7 +719,7 @@
       "name": "Facebook",
       "bundleIdentifier": "com.facebook.Facebook",
       "developerName": "Meta Platforms, Inc.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/89/b1/9189b13c-0c43-53f8-19d8-ad683fb6d420/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/43/96/064396d5-4537-e2f2-8c34-3fc506f180b6/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "localizedDescription": "Onde pessoas reais estimulam a curiosidade. Não importa se você está comprando acessórios usados, mostrando um reel para aquele grupo que entende você ou rindo junto por causa de imagens divertidas elaboradas pela IA: o Facebook ajuda a fazer as coisas acontecerem como nenhuma outra rede social.\n\nExplore e amplie seus interesses: \n* Peça que a IA da Meta pesquise tópicos importantes para você e receba resultados instantâneos e mais interativos do que apenas textos\n* Busque as melhores ofertas e tesouros escondidos no Marketplace para cultivar seus hobbies\n* Personalize seu feed para ver mais coisas de que você gosta e menos coisas de que não gosta\n* Explore reels e vídeos para assistir a tutoriais ou para um rápido entretenimento\n\nConecte-se com pessoas e comunidades:\n* Participe de grupos para obter dicas de pessoas reais com experiências reais\n* Ative o compartilhamento com o Instagram para economizar tempo\n* Envie, de forma privada, publicações com as quais só seu melhor amigo vai se identificar ou aquela tendência do Reels que todo mundo está comentando\n\nCompartilhe seu mundo:\n* Use a IA generativa para encantar os amigos com imagens personalizadas ou para ajudar você a escrever publicações\n* Personalize seu perfil para escolher como você se apresenta e quem vê suas publicações\n* Crie reels com facilidade usando modelos em alta ou mostre sua criatividade com um conjunto completo de ferramentas de edição\n* Capture momentos enquanto eles acontecem com os stories\n\nTermos e políticas: https://www.facebook.com/policies_center\n\nSaiba como estamos trabalhando para ajudar a manter nossas comunidades seguras por meio das tecnologias da Meta na Central de Segurança da Meta: https://about.meta.com/actions/safety",
       "screenshotURLs": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/d3/9c/ecd39c66-4b07-f453-c811-6513d6e05e8d/1-iOS-Marketplace.png/320x480bb.jpg",
@@ -732,7 +732,16 @@
       ],
       "versions": [
         {
-          "version": "588.1",
+          "version": "589.0.0",
+          "buildVersion": "1128161262",
+          "date": "2026-12-02T08:18:46Z",
+          "size": 245881093,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1Ke9ksGIQ2DooaPB93hYU_1ZiENtePVlp/Facebook_589.0.0.ipa?packageRevision=42e3cd64de9cf11fd3daff19a83ee642fd885a87718812d19ba7c4be06c82054&tweak=Facebook+Plus&tweakVersion=1.1.1&packageLabel=Facebook+Plus+1.1.1",
+          "localizedDescription": "Nossas equipes solucionaram muitas falhas, corrigiram problemas que você relatou e tornaram o app mais rápido.",
+          "ipaVersion": "589.0.0"
+        },
+        {
+          "version": "588.1.0",
           "buildVersion": "1119078847",
           "date": "2026-11-20T07:29:44Z",
           "size": 241364122,
@@ -840,11 +849,11 @@
           "ipaVersion": "579.0.0"
         }
       ],
-      "version": "588.1",
-      "versionDate": "2026-11-20T07:29:44Z",
-      "size": 241364122,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/1fVJUyIGa0JYYJ6Ql3P4Po-XAmx1uOSmU/Facebook_588.1.0.ipa?packageRevision=42e3cd64de9cf11fd3daff19a83ee642fd885a87718812d19ba7c4be06c82054&tweak=Facebook+Plus&tweakVersion=1.1.1&packageLabel=Facebook+Plus+1.1.1",
-      "ipaVersion": "588.1.0"
+      "version": "589.0.0",
+      "versionDate": "2026-12-02T08:18:46Z",
+      "size": 245881093,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1Ke9ksGIQ2DooaPB93hYU_1ZiENtePVlp/Facebook_589.0.0.ipa?packageRevision=42e3cd64de9cf11fd3daff19a83ee642fd885a87718812d19ba7c4be06c82054&tweak=Facebook+Plus&tweakVersion=1.1.1&packageLabel=Facebook+Plus+1.1.1",
+      "ipaVersion": "589.0.0"
     },
     {
       "name": "Facetune",
