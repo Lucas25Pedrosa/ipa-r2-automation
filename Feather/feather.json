@@ -1782,7 +1782,7 @@
       "name": "Photoleap",
       "bundleIdentifier": "com.lightricks.Enlight-Editor",
       "developerName": "Lightricks Ltd.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/c1/af/17c1af74-f40a-26d8-991c-36a047b13d17/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/39/09/293909d7-e490-b315-0fc7-90ed1787f7f7/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "Conheça o LTX AI Generator (anteriormente Photoleap) — uma ferramenta gratuita, alimentada por IA, para transformar imagens em vídeos, dar vida às ideias com texto para imagem ou aplicar presets de IA em alta.\n\nBem-vindo à ferramenta criativa de nova geração que transforma fotos estáticas em vídeos dinâmicos e impactantes usando IA generativa. Seja você um criador de conteúdo, contador de histórias ou apenas queira se divertir com suas fotos, o LTX AI oferece resultados de qualidade profissional em segundos.\n\nNo centro está o modelo LTX AI — um motor poderoso que transforma suas ideias em visuais impressionantes, sem necessidade de habilidades técnicas. Basta escrever um prompt e gerar seu vídeo gratuitamente.\n\nRecursos Gratuitos\n\nTexto para Imagem: Transforme palavras em arte deslumbrante com a poderosa ferramenta de texto para imagem da Photoleap.\n\nGerador de Imagem para Vídeo (I2V): Transforme qualquer foto em uma animação cinematográfica com um único toque. Adicione movimento, estilo e atmosfera em segundos.\n\nEfeitos e Presets de IA em Alta: Aplique efeitos de IA populares para transformações rápidas e de alta qualidade.\n\nAssinantes\n\nAtualize para desbloquear ferramentas premium como edição de fotos avançada, retratos com IA, animação, camadas e efeitos visuais de nível profissional.\n\nPor Que Criadores Amam o LTX AI\n\nBaseado no LTX AI da Lightricks\n\nSem limites de renderização para recursos principais\n\nSaídas de alta qualidade e alta resolução\n\nProcessamento ultrarrápido\n\nExportações prontas para redes sociais\n\nPerfeito para Instagram, TikTok, Reels, YouTube Shorts e mais\n\nSeja criando conteúdo para seu público ou explorando sua imaginação, o LTX AI oferece liberdade para criar, publicar e impressionar.\n\n- Termos de uso: https://static.lightricks.com/legal/terms-of-use.pdf;\n- Política de privacidade: https://static.lightricks.com/legal/privacy-policy.pdf.",
       "screenshotURLs": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a1/23/f4/a123f4d6-6be0-3248-b046-2ea4d88d2e3f/37c29d34-cd8e-4ad5-b723-c40e421aa593_5.5__Screen_01_v2_PTBR.jpg/392x696bb.jpg",
@@ -1798,20 +1798,29 @@
       ],
       "versions": [
         {
+          "version": "2.125",
+          "buildVersion": "6841",
+          "date": "2026-12-02T17:31:24Z",
+          "size": 402064126,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1m6JY5gjY0_kT6sGdG4EALogwtsG0SaQY/Photoleap_2.125.ipa?packageRevision=2461b7fb7ac71c61afdaa4f2828b0519427fd2d883af935a36859760b0c1c320&tweak=Photoleap+Unlimited&tweakVersion=1.0&packageLabel=Photoleap+Unlimited+1.0",
+          "localizedDescription": "Agora, com o Generative Fill, você pode recriar qualquer coisa que imaginar. Selecione uma área de imagem, insira uma mensagem e desfrute de resultados melhorados.",
+          "ipaVersion": "2.125"
+        },
+        {
           "version": "2.124",
           "buildVersion": "6814",
           "date": "2026-08-05T12:01:03Z",
           "size": 393025838,
           "downloadURL": "https://drive.lucaspedrosa.shop/d/1PMo-OwP-RyM8z2kZoZQg0QYRXsAaQYn4/Photoleap%20-%202.124.ipa?packageRevision=2461b7fb7ac71c61afdaa4f2828b0519427fd2d883af935a36859760b0c1c320&tweak=Photoleap+Unlimited&tweakVersion=1.0&packageLabel=Photoleap+Unlimited+1.0",
-          "localizedDescription": "Agora, com o Generative Fill, você pode recriar qualquer coisa que imaginar. Selecione uma área de imagem, insira uma mensagem e desfrute de resultados melhorados.",
+          "localizedDescription": "Demos uma transformação no AI Transform! Agora com o Generative Fill, você pode Recriar qualquer coisa que imaginar. Selecione uma área de imagem, insira um prompt e aproveite resultados melhores.",
           "ipaVersion": "2.124"
         }
       ],
-      "version": "2.124",
-      "versionDate": "2026-08-05T12:01:03Z",
-      "size": 393025838,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/1PMo-OwP-RyM8z2kZoZQg0QYRXsAaQYn4/Photoleap%20-%202.124.ipa?packageRevision=2461b7fb7ac71c61afdaa4f2828b0519427fd2d883af935a36859760b0c1c320&tweak=Photoleap+Unlimited&tweakVersion=1.0&packageLabel=Photoleap+Unlimited+1.0",
-      "ipaVersion": "2.124"
+      "version": "2.125",
+      "versionDate": "2026-12-02T17:31:24Z",
+      "size": 402064126,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1m6JY5gjY0_kT6sGdG4EALogwtsG0SaQY/Photoleap_2.125.ipa?packageRevision=2461b7fb7ac71c61afdaa4f2828b0519427fd2d883af935a36859760b0c1c320&tweak=Photoleap+Unlimited&tweakVersion=1.0&packageLabel=Photoleap+Unlimited+1.0",
+      "ipaVersion": "2.125"
     },
     {
       "name": "Picsart",
