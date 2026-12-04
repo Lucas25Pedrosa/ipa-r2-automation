@@ -14,6 +14,15 @@
           ],
           "currentRevision": "bc65e430b671d0f9f8e4cdc3a8847d03efc7e6822ad9a53bfee16fdcb8d33aaa",
           "packageLabel": "iQFace 1.2"
+        },
+        {
+          "name": "Facebook Plus",
+          "currentVersion": "1.1.1",
+          "knownVersions": [
+            "1.1.1"
+          ],
+          "currentRevision": "42e3cd64de9cf11fd3daff19a83ee642fd885a87718812d19ba7c4be06c82054",
+          "packageLabel": "Facebook Plus 1.1.1"
         }
       ]
     },
@@ -42,7 +51,7 @@
       "addons": [
         {
           "name": "Regram",
-          "currentVersion": "7.0",
+          "currentVersion": "7.3",
           "knownVersions": [
             "6.0.1",
             "6.1",
@@ -50,10 +59,11 @@
             "6.3",
             "6.4",
             "6.5",
-            "7.0"
+            "7.0",
+            "7.3"
           ],
-          "currentRevision": "45b7b426a45d303939a2041592e64c85f225504d39755c9d390143f1f787874f",
-          "packageLabel": "Regram 7.0"
+          "currentRevision": "f8ddab575d0c93f73fd2f1579b01d6dc018ad22a959ac93eefb2af323b8bc8b1",
+          "packageLabel": "Regram 7.3"
         }
       ]
     },
@@ -62,13 +72,14 @@
       "addons": [
         {
           "name": "RXTikTok",
-          "currentVersion": "2.0.4",
+          "currentVersion": "2.1.1",
           "knownVersions": [
             "1.6.6",
-            "2.0.4"
+            "2.0.4",
+            "2.1.1"
           ],
-          "currentRevision": "c5775b74d7e57fe951d3bc34babc122b892a13e24d8289c42e02f1a95c89e144",
-          "packageLabel": "RXTikTok 2.0.4"
+          "currentRevision": "5e0f1739ed378ee7fb4d7cd3f9b848f37ceae8117171ed891b0723d3ca75f73d",
+          "packageLabel": "RXTikTok 2.1.1"
         },
         {
           "name": "RXTikTok Beta",
@@ -109,6 +120,15 @@
           ],
           "currentRevision": "a1ef04ee38bf732a538d42c66460506faacc212c6c8cf14d3b92ff09d92b11d2",
           "packageLabel": "BHTwitter 7.3.1"
+        },
+        {
+          "name": "NeoFreeBird",
+          "currentVersion": "7.4.0.1",
+          "knownVersions": [
+            "7.4.0.1"
+          ],
+          "currentRevision": "db594e170910fd8fa2d7593c6b80b5101dafa07127244fb3e2abfa7f30ee8d9a",
+          "packageLabel": "NeoFreeBird 7.4.0.1"
         }
       ]
     },
@@ -134,15 +154,16 @@
         },
         {
           "name": "iQTele",
-          "currentVersion": "1.5",
+          "currentVersion": "1.6",
           "knownVersions": [
             "1.2",
             "1.3.2",
             "1.4",
-            "1.5"
+            "1.5",
+            "1.6"
           ],
-          "currentRevision": "5e3b7edec4598b700cfe5d4c732c9045b6df5c6846449fa7d24a1764f5495afb",
-          "packageLabel": "iQTele 1.5"
+          "currentRevision": "dd3120a1768d6838d6633ae0fa81cceda7b3a53c184e8fa5346eec518e26c226",
+          "packageLabel": "iQTele 1.6"
         }
       ]
     },
@@ -469,12 +490,13 @@
         },
         {
           "name": "Watusi",
-          "currentVersion": "1.0.1",
+          "currentVersion": "1.1",
           "knownVersions": [
-            "1.0.1"
+            "1.0.1",
+            "1.1"
           ],
-          "currentRevision": "1d1448bb8898c3fdf16fc3b6338fb33e64a3ba38d2f1830e3aeaf3bc63fd467a",
-          "packageLabel": "Watusi 1.0.1"
+          "currentRevision": "4782b8569b1b0e7810ce1de67337efc2dc117da94c65e29676a5c00b0fbea3a7",
+          "packageLabel": "Watusi 1.1"
         }
       ]
     },
@@ -498,7 +520,7 @@
         },
         {
           "name": "YTKACE",
-          "currentVersion": "1.1.8",
+          "currentVersion": "1.2.0",
           "knownVersions": [
             "0.9.3",
             "1.0.0",
@@ -507,10 +529,11 @@
             "1.1.3",
             "1.1.4",
             "1.1.5",
-            "1.1.8"
+            "1.1.8",
+            "1.2.0"
           ],
-          "currentRevision": "bfcc39e5a9d978f1316f0b5d5a204dd1954e321f13797b7c74172eb510272dec",
-          "packageLabel": "YTKACE 1.1.8"
+          "currentRevision": "a5d9595978f6f8a8306599d7959ad102622b5888879d1d74d83c03a6c52cc629",
+          "packageLabel": "YTKACE 1.2.0"
         },
         {
           "name": "YTKACE Glass",
@@ -535,6 +558,15 @@
           ],
           "currentRevision": "07e8169712eb237a0bfa02bf4009ff8cc3aad202f5b6910c65007622ce99815d",
           "packageLabel": "Rain 0.10.0"
+        },
+        {
+          "name": "Unbound",
+          "currentVersion": "1.13.1",
+          "knownVersions": [
+            "1.13.1"
+          ],
+          "currentRevision": "63fc85e7ed09ba65ba1da584fca620cb1a8dfa58db39d2849bcc6104b2951150",
+          "packageLabel": "Unbound 1.13.1"
         }
       ]
     },
@@ -585,13 +617,14 @@
       "addons": [
         {
           "name": "iQTele",
-          "currentVersion": "1.5",
+          "currentVersion": "1.6",
           "knownVersions": [
             "1.4",
-            "1.5"
+            "1.5",
+            "1.6"
           ],
-          "currentRevision": "67be950e130d40cfe1cac9bd89a4bc7854cef4a25b388f046f8a7e9f3bc7bcde",
-          "packageLabel": "iQTele 1.5"
+          "currentRevision": "75db5d51c562a34fbde500c517a4f3a1aa5221324d2e6e2e8340053698421aa8",
+          "packageLabel": "iQTele 1.6"
         },
         {
           "name": "Lead",
@@ -615,6 +648,34 @@
           ],
           "currentRevision": "68cd10bc6eade73dcb9eac266589a5e11681e3c4480929d58750ad7c90d1baea",
           "packageLabel": "Bazaart Super Unlocked 1.0"
+        }
+      ]
+    },
+    "com.theblackholecompany.ImageCompressor1": {
+      "name": "Compressor de Vídeo",
+      "addons": [
+        {
+          "name": "Compressor Pro",
+          "currentVersion": "1.0",
+          "knownVersions": [
+            "1.0"
+          ],
+          "currentRevision": "88ed2de8b410deb80014ba0e747f082b3a3eb9f1200bfbf7d3f891b833cf6d19",
+          "packageLabel": "Compressor Pro 1.0"
+        }
+      ]
+    },
+    "com.iaftt.flightplusfree": {
+      "name": "Flight Tracker + Avião ao Vivo",
+      "addons": [
+        {
+          "name": "Flight Tracker Pro",
+          "currentVersion": "1.0",
+          "knownVersions": [
+            "1.0"
+          ],
+          "currentRevision": "a6851956f405a655bb3b5ab175aa113140d4c810d1fb3eb6a7d7b38a552dd803",
+          "packageLabel": "Flight Tracker Pro 1.0"
         }
       ]
     }
