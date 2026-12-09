@@ -2716,7 +2716,7 @@
       "name": "WhatsApp",
       "bundleIdentifier": "net.whatsapp.WhatsApp",
       "developerName": "WhatsApp Inc.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/c1/a9/23c1a9a9-5980-dc41-9a9b-95db89558dc2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/e0/40/02e040fc-6bd3-6497-c8b6-e8daf2c08aee/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "O WhatsApp from Meta é um app gratuito de mensagens e ligações usado por mais de dois bilhões de pessoas em mais de 180 países. O app é muito simples, confiável e privado, o que o torna perfeito para manter contato com seus amigos e familiares em todo o mundo. O WhatsApp está disponível para celular, tablet e computador, não cobra taxas de assinatura* e funciona mesmo quando a conexão à internet está lenta.\n\nMensagens e ligações privadas para o mundo todo\n\nSua privacidade é nossa prioridade. Com a criptografia de ponta a ponta, você pode ter certeza de que suas mensagens e ligações ficam somente entre você e as pessoas que você escolher. Nem mesmo o WhatsApp pode ler ou ouvi-las.\n\nConexões simples e seguras num piscar de olhos\n\nVocê só precisa de um número de telefone. Não é necessário criar nome de usuário ou senha. Veja facilmente seus contatos no WhatsApp e comece a conversar. Além disso, é possível vincular facilmente seus outros dispositivos, incluindo iPads, garantindo uma conectividade perfeita.\n\nLigações de voz e de vídeo de alta qualidade\n\nAproveite as ligações de voz e de vídeo seguras e gratuitas com até 32 pessoas de uma só vez. Suas ligações funcionam em todos os dispositivos, mesmo em conexões mais lentas, usando o serviço de internet do seu celular ou tablet.\n\nConversas em grupo para manter o contato\n\nFique perto de amigos e familiares por meio de ligações e conversas em grupo protegidas com a criptografia de ponta a ponta. Compartilhe mensagens, fotos, vídeos e documentos em celulares, tablets e computadores. Você também pode usar links de ligações e compartilhamento de tela para facilitar as ligações em grupo e a colaboração.\n\nComunicação em tempo real\n\nVocê pode compartilhar sua localização com as pessoas em suas conversas individuais ou em grupo ao usar o WhatsApp no seu celular. Ou gravar uma mensagem de voz para aqueles momentos em que apenas o texto não é suficiente.\n\nCompartilhe seu dia a dia no Status\n\nCompartilhe momentos do dia a dia com aqueles que mais importam. Com o Status, você pode compartilhar atualizações de texto, fotos, vídeos e GIFs que desaparecem após 24 horas. Além disso, você tem total controle sobre quem pode ver seu status. Escolha com quem deseja compartilhá-lo: todos os seus contatos ou somente as pessoas que você selecionar. E dê vida ao seu dia a dia.\n\n*O uso de dados móveis poderá ser cobrado. Fale com sua operadora para saber mais.\n\n\n---------------------------------------------------------------------------\n\nSe tiver alguma dúvida ou comentário, abra o WhatsApp e acesse Configurações > Ajuda > Fale conosco.\n\nTermos de Serviço: https://www.whatsapp.com/legal/terms-of-service \n\nSaiba mais sobre o envio de mensagens privadas: https://www.whatsapp.com/privacy \n\nSaiba mais sobre a segurança do WhatsApp: https://www.whatsapp.com/security",
       "screenshotURLs": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/85/41/2585412c-b10e-f3d8-6d8f-e88649571be8/6.9__Display_1-pt_BR.png/320x480bb.jpg",
@@ -2726,6 +2726,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/eb/ce/b8ebce62-0cfc-71a1-82ae-eabc6633be83/6.9__Display_5-pt_BR.png/320x480bb.jpg"
       ],
       "versions": [
+        {
+          "version": "26.48.74",
+          "buildVersion": "1131837270",
+          "date": "2026-12-09T16:46:21Z",
+          "size": 196859545,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1ztQm46KkkLNXMeK1q5m8YG6G3R9CBd0p/WhatsApp_26.48.74.ipa?packageRevision=5d94d4fc3c9fb8d3b1f489e0b236238a9dafca54b644f6d3edcfc3157477d3e3&tweak=Watusi&tweakVersion=1.2&packageLabel=Watusi+1.2",
+          "localizedDescription": "Atualizamos nosso app regularmente para corrigir erros, otimizar o desempenho e aprimorar a experiência dos nossos usuários. Agradecemos por usar o WhatsApp!",
+          "ipaVersion": "26.48.74"
+        },
         {
           "version": "26.47.74",
           "buildVersion": "1129600208",
@@ -2738,7 +2747,7 @@
         {
           "version": "26.47.73",
           "buildVersion": "1127928927",
-          "date": "2026-12-03T16:46:58Z",
+          "date": "2026-12-01T12:02:24Z",
           "size": 189384249,
           "downloadURL": "https://drive.lucaspedrosa.shop/d/1BxDjgDRNNpgnX41E43pJ9fgzXvAyTk0z/WhatsApp_26.47.73.ipa?packageRevision=4782b8569b1b0e7810ce1de67337efc2dc117da94c65e29676a5c00b0fbea3a7&tweak=Watusi&tweakVersion=1.1&packageLabel=Watusi+1.1",
           "localizedDescription": "Atualizamos nosso app regularmente para corrigir erros, otimizar o desempenho e aprimorar a experiência dos nossos usuários. Agradecemos por usar o WhatsApp!",
@@ -2907,11 +2916,11 @@
           "ipaVersion": "26.36.74"
         }
       ],
-      "version": "26.47.74",
-      "versionDate": "2026-12-03T16:46:58Z",
-      "size": 189671141,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/17F5DnUvbZy0p0fhhB7OKlpoDe21e5b3g/WhatsApp_26.47.74.ipa?packageRevision=5d94d4fc3c9fb8d3b1f489e0b236238a9dafca54b644f6d3edcfc3157477d3e3&tweak=Watusi&tweakVersion=1.2&packageLabel=Watusi+1.2",
-      "ipaVersion": "26.47.74"
+      "version": "26.48.74",
+      "versionDate": "2026-12-09T16:46:21Z",
+      "size": 196859545,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1ztQm46KkkLNXMeK1q5m8YG6G3R9CBd0p/WhatsApp_26.48.74.ipa?packageRevision=5d94d4fc3c9fb8d3b1f489e0b236238a9dafca54b644f6d3edcfc3157477d3e3&tweak=Watusi&tweakVersion=1.2&packageLabel=Watusi+1.2",
+      "ipaVersion": "26.48.74"
     },
     {
       "name": "X",
