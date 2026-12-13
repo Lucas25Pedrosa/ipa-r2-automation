@@ -1,0 +1,105 @@
+name: Apple Watch - Auditoria da Source
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/watchos-compatibility.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Auditar os IPAs atuais
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv, json, os, pathlib, plistlib, re, subprocess, tempfile, zipfile
+          from urllib.parse import urlsplit
+          source = json.loads(pathlib.Path('Feather/feather.json').read_text())
+          out = pathlib.Path('watchos-report'); out.mkdir(exist_ok=True)
+          rows = []
+          def read_plist(z, path):
+              with z.open(path) as f:
+                  data = f.read(2 * 1024 * 1024 + 1)
+              if len(data) > 2 * 1024 * 1024:
+                  raise ValueError('Info.plist excede limite de leitura')
+              return plistlib.loads(data)
+          def audit(path):
+              with zipfile.ZipFile(path) as z:
+                  names = set(z.namelist())
+                  roots = sorted(p for p in names if re.fullmatch(r'Payload/[^/]+\.app/Info\.plist', p))
+                  if len(roots) != 1:
+                      raise ValueError('Bundle principal ausente ou ambiguo')
+                  main = read_plist(z, roots[0]); root = roots[0].removesuffix('Info.plist')
+                  watches, notes = [], []
+                  candidates = sorted(p for p in names if re.fullmatch(re.escape(root) + r'Watch/[^/]+\.app/Info\.plist', p))
+                  if not candidates and any(p.startswith(root+'Watch/') and not p.endswith('/') for p in names):
+                      notes.append('Pasta Watch com conteudo, mas sem Info.plist de app')
+                  for p in candidates:
+                      try:
+                          info = read_plist(z, p); base = p.removesuffix('Info.plist')
+                          platforms = info.get('CFBundleSupportedPlatforms', [])
+                          marker = info.get('WKWatchKitApp') is True or 'WatchOS' in platforms or info.get('DTPlatformName') == 'watchos'
+                          companion = info.get('WKCompanionAppBundleIdentifier')
+                          executable = info.get('CFBundleExecutable')
+                          ext = sorted(n for n in names if re.fullmatch(re.escape(base)+r'PlugIns/[^/]+\.appex/Info\.plist',n))
+                          issues = []
+                          if not marker: issues.append('plataforma watchOS nao confirmada')
+                          if not executable or base+executable not in names: issues.append('executavel ausente')
+                          if companion and companion != main.get('CFBundleIdentifier'): issues.append('bundle ID do companion divergente')
+                          if not info.get('CFBundleIdentifier'): issues.append('bundle ID ausente')
+                          watches.append({'bundle_id':info.get('CFBundleIdentifier'), 'minimum_watchos':info.get('MinimumOSVersion'), 'companion':companion,'extensions':len(ext),'issues':issues,'path':base})
+                      except Exception as e:
+                          notes.append(f'Falha ao ler componente Watch: {type(e).__name__}')
+                  # An app may use WatchConnectivity without an embedded watchOS app.
+                  valid = [w for w in watches if not w['issues']]
+                  status = 'APP_WATCH_PRESENTE' if valid else ('REVISAR' if candidates or notes else 'SEM_APP_WATCH_NO_IPA')
+                  if notes or any(w['issues'] for w in watches): status = 'REVISAR'
+                  return status, watches, notes
+          for i, app in enumerate(source['apps'], 1):
+              v = (app.get('versions') or [{}])[0]
+              url = app.get('downloadURL') or v.get('downloadURL')
+              row = {'app':app.get('name',''), 'bundle_id':app.get('bundleIdentifier',''), 'version':app.get('version') or v.get('version',''), 'status':'ERRO', 'watch_apps':[], 'notes':[]}
+              print(f"[{i}/{len(source['apps'])}] {row['app']}", flush=True)
+              try:
+                  if not url or urlsplit(url).scheme != 'https': raise ValueError('URL HTTPS ausente')
+                  with tempfile.TemporaryDirectory() as td:
+                      ipa = pathlib.Path(td)/'app.ipa'
+                      result = subprocess.run(['curl','--fail','--silent','--show-error','--location','--proto','=https','--proto-redir','=https','--retry','2','--connect-timeout','20','--max-time','180','--output',str(ipa),url],capture_output=True)
+                      if result.returncode: raise ValueError(f'Download falhou (curl {result.returncode})')
+                      row['downloaded_bytes'] = ipa.stat().st_size
+                      row['status'], row['watch_apps'], row['notes'] = audit(ipa)
+              except Exception as e:
+                  row['notes'].append(str(e)[:300])
+              rows.append(row)
+              print(row['status'], flush=True)
+          (out/'report.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+          with (out/'report.csv').open('w',newline='',encoding='utf-8-sig') as f:
+              writer = csv.writer(f); writer.writerow(['App','Bundle ID iOS','Versao','Resultado','Bundle IDs watchOS','watchOS minimo','Extensoes','Observacoes'])
+              for r in rows:
+                  w=r['watch_apps']; writer.writerow([r['app'],r['bundle_id'],r['version'],r['status'], '; '.join(str(x['bundle_id'] or '') for x in w), '; '.join(str(x['minimum_watchos'] or 'Nao declarado') for x in w),sum(x['extensions'] for x in w),'; '.join(r['notes']+[i for x in w for i in x['issues']])])
+          def cell(s): return str(s).replace('|','\\|').replace('\n',' ').replace('\r',' ')
+          counts = {s:sum(r['status']==s for r in rows) for s in ['APP_WATCH_PRESENTE','SEM_APP_WATCH_NO_IPA','REVISAR','ERRO']}
+          labels = {'APP_WATCH_PRESENTE':'App Watch presente','SEM_APP_WATCH_NO_IPA':'Sem app Watch no IPA','REVISAR':'Revisar','ERRO':'Erro de analise'}
+          lines = ['# Auditoria Apple Watch', '', f'Total: {len(rows)} IPAs atuais', '']+[f'- {labels[s]}: {n}' for s,n in counts.items()]+['','| Aplicativo | Versao | Resultado | watchOS minimo |','|---|---|---|---|']
+          for r in rows:
+              minimum = ', '.join(str(w['minimum_watchos'] or 'Nao declarado') for w in r['watch_apps']) or '—'
+              lines.append('| '+' | '.join(map(cell,[r['app'],r['version'],labels[r['status']],minimum]))+' |')
+          lines += ['', 'A presenca de um app Watch no IPA nao garante instalacao ou funcionamento apos a assinatura. Ausencia no IPA nao exclui a existencia de uma versao separada na App Store.']
+          report='\n'.join(lines)+'\n'; (out/'report.md').write_text(report)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(report)
+          if counts['ERRO'] or counts['REVISAR']:
+              print('::warning::Auditoria com itens inconclusivos; consulte o relatorio.')
+          PY
+      - name: Publicar relatorio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: watchos-compatibility
+          path: watchos-report/
+          if-no-files-found: error
+          retention-days: 7
