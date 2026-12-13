@@ -60,6 +60,68 @@ jobs:
                   status = 'APP_WATCH_PRESENTE' if valid else ('REVISAR' if candidates or notes else 'SEM_APP_WATCH_NO_IPA')
                   if notes or any(w['issues'] for w in watches): status = 'REVISAR'
                   return status, watches, notes
+          from urllib.parse import urlencode
+          from urllib.request import urlopen, Request
+          import time
+          from datetime import datetime, timezone
+          def get_json(base, params):
+              url = base+'?'+urlencode(params)
+              for attempt in range(2):
+                  try:
+                      with urlopen(Request(url, headers={'User-Agent':'Feather-Compatibility-Audit/1.0','Accept':'application/json'}),timeout=20) as res:
+                          return json.loads(res.read(8*1024*1024))
+                  except Exception:
+                      if attempt: raise
+                      time.sleep(4)
+          def apple_lookup(bundle):
+              a = {'status':'INCONCLUSIVO','country':None,'track_id':None,'store_version':None,'store_url':None,'watch_bundle_id':None,'is_apple_watch_supported':None,'supported_devices_watch':[],'evidence':[],'errors':[],'queried_at':datetime.now(timezone.utc).isoformat()}
+              if not bundle:
+                  a['errors'].append('Bundle ID ausente')
+                  return a
+              for country in ['br','us']:
+                  try:
+                      data=get_json('https://itunes.apple.com/lookup',{'bundleId':bundle,'country':country,'entity':'software'})
+                      time.sleep(3.1)
+                      app=next((x for x in data.get('results',[]) if str(x.get('bundleId','')).lower()==bundle.lower()),None)
+                      if not app:
+                          a['errors'].append(country+': bundle ID nao encontrado no Lookup')
+                          continue
+                      a.update(country=country,track_id=app.get('trackId'),store_version=app.get('version'),store_url=app.get('trackViewUrl'),supported_devices_watch=[x for x in app.get('supportedDevices',[]) if 'watch' in str(x).lower()])
+                      if a['supported_devices_watch']:
+                          a['evidence'].append('iTunes Lookup: supportedDevices inclui Watch')
+                      if not a['track_id']:
+                          continue
+                      try:
+                          mdm=get_json('https://uclient-api.itunes.apple.com/WebObjects/MZStorePlatform.woa/wa/lookup',{'version':2,'id':a['track_id'],'p':'mdm-lockup','caller':'MDM','platform':'enterprisestore','cc':country,'l':'en'})
+                          item=mdm.get('results',{}).get(str(a['track_id']))
+                          if not isinstance(item,dict) or str(item.get('bundleId','')).lower()!=bundle.lower():
+                              raise ValueError('MDM sem registro do bundle ID consultado')
+                          flag=item.get('isAppleWatchSupported')
+                          a['is_apple_watch_supported']=flag if isinstance(flag,bool) else None
+                          a['watch_bundle_id']=item.get('watchBundleID') or item.get('watchBundleId')
+                          if a['watch_bundle_id']: a['evidence'].append('MDM: watchBundleID')
+                          if isinstance(flag,bool): a['evidence'].append('MDM: isAppleWatchSupported='+str(flag).lower())
+                      except Exception as e:
+                          a['errors'].append(country+': MDM '+type(e).__name__+' '+str(e)[:140])
+                      yes=bool(a['watch_bundle_id'] or a['is_apple_watch_supported'] is True or a['supported_devices_watch'])
+                      if yes and a['is_apple_watch_supported'] is False:
+                          a['errors'].append('Metadados Apple contraditorios')
+                          return a
+                      if yes:
+                          a['status']='SIM'
+                          return a
+                      if a['is_apple_watch_supported'] is False:
+                          a['status']='NAO'
+                          return a
+                  except Exception as e:
+                      a['errors'].append(country+': Lookup '+type(e).__name__+' '+str(e)[:140])
+              return a
+          def compare(r):
+              ipa, apple = r['status'],r['apple']['status']
+              if ipa in ('ERRO','REVISAR') or apple=='INCONCLUSIVO': return 'INCONCLUSIVO'
+              if apple=='SIM' and ipa=='SEM_APP_WATCH_NO_IPA': return 'FALTA_WATCH_NO_IPA'
+              if apple=='NAO' and ipa=='APP_WATCH_PRESENTE': return 'WATCH_NO_IPA_NAO_DECLARADO'
+              return 'COERENTE'
           for i, app in enumerate(source['apps'], 1):
               v = (app.get('versions') or [{}])[0]
               url = app.get('downloadURL') or v.get('downloadURL')
@@ -75,24 +137,27 @@ jobs:
                       row['status'], row['watch_apps'], row['notes'] = audit(ipa)
               except Exception as e:
                   row['notes'].append(str(e)[:300])
+              row['apple'] = apple_lookup(row['bundle_id'])
+              row['comparison'] = compare(row)
               rows.append(row)
-              print(row['status'], flush=True)
+              print(f"{row['status']} | Apple: {row['apple']['status']} | {row['comparison']}", flush=True)
           (out/'report.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
           with (out/'report.csv').open('w',newline='',encoding='utf-8-sig') as f:
-              writer = csv.writer(f); writer.writerow(['App','Bundle ID iOS','Versao','Resultado','Bundle IDs watchOS','watchOS minimo','Extensoes','Observacoes'])
+              writer = csv.writer(f); writer.writerow(['App','Bundle ID iOS','Versao','Resultado','Bundle IDs watchOS','watchOS minimo','Extensoes','Observacoes','Apple Watch oficial','Apple versao','Apple ID','Apple URL','Apple pais','Apple watchBundleID','Apple isAppleWatchSupported','Apple evidencia','Apple erros','Comparacao'])
               for r in rows:
-                  w=r['watch_apps']; writer.writerow([r['app'],r['bundle_id'],r['version'],r['status'], '; '.join(str(x['bundle_id'] or '') for x in w), '; '.join(str(x['minimum_watchos'] or 'Nao declarado') for x in w),sum(x['extensions'] for x in w),'; '.join(r['notes']+[i for x in w for i in x['issues']])])
+                  w=r['watch_apps']; writer.writerow([r['app'],r['bundle_id'],r['version'],r['status'], '; '.join(str(x['bundle_id'] or '') for x in w), '; '.join(str(x['minimum_watchos'] or 'Nao declarado') for x in w),sum(x['extensions'] for x in w),'; '.join(r['notes']+[i for x in w for i in x['issues']]),r['apple']['status'],r['apple']['store_version'],r['apple']['track_id'],r['apple']['store_url'],r['apple']['country'],r['apple']['watch_bundle_id'],r['apple']['is_apple_watch_supported'],'; '.join(r['apple']['evidence']),'; '.join(r['apple']['errors']),r['comparison']])
           def cell(s): return str(s).replace('|','\\|').replace('\n',' ').replace('\r',' ')
           counts = {s:sum(r['status']==s for r in rows) for s in ['APP_WATCH_PRESENTE','SEM_APP_WATCH_NO_IPA','REVISAR','ERRO']}
           labels = {'APP_WATCH_PRESENTE':'App Watch presente','SEM_APP_WATCH_NO_IPA':'Sem app Watch no IPA','REVISAR':'Revisar','ERRO':'Erro de analise'}
-          lines = ['# Auditoria Apple Watch', '', f'Total: {len(rows)} IPAs atuais', '']+[f'- {labels[s]}: {n}' for s,n in counts.items()]+['','| Aplicativo | Versao | Resultado | watchOS minimo |','|---|---|---|---|']
+          lines = ['# Auditoria Apple Watch', '', f'Total: {len(rows)} IPAs atuais', '']+[f'- {labels[s]}: {n}' for s,n in counts.items()]+['',f"- Apple declara Watch: {sum(r['apple']['status']=='SIM' for r in rows)}",f"- Apple inconclusivo: {sum(r['apple']['status']=='INCONCLUSIVO' for r in rows)}",f"- Watch ausente no IPA mas declarado pela Apple: {sum(r['comparison']=='FALTA_WATCH_NO_IPA' for r in rows)}",'','| Aplicativo | Versao IPA | Resultado IPA | watchOS minimo IPA | Apple Watch oficial | Versao App Store | Watch bundle ID Apple | Comparacao |','|---|---|---|---|---|---|---|---|']
           for r in rows:
               minimum = ', '.join(str(w['minimum_watchos'] or 'Nao declarado') for w in r['watch_apps']) or '—'
-              lines.append('| '+' | '.join(map(cell,[r['app'],r['version'],labels[r['status']],minimum]))+' |')
+              lines.append('| '+' | '.join(map(cell,[r['app'],r['version'],labels[r['status']],minimum,r['apple']['status'],r['apple']['store_version'] or '—',r['apple']['watch_bundle_id'] or '—',r['comparison']]))+' |')
           lines += ['', 'A presenca de um app Watch no IPA nao garante instalacao ou funcionamento apos a assinatura. Ausencia no IPA nao exclui a existencia de uma versao separada na App Store.']
+          lines += ['', 'Apple: iTunes Lookup por bundle ID, Content Metadata Lookup (MDM) por ID numerico. Loja BR com fallback US. Ausencia de campo explicito ou falha de API = INCONCLUSIVO, nunca NAO. A versao oficial pode divergir do IPA. Consulte JSON/CSV para evidencias e erros por app.']
           report='\n'.join(lines)+'\n'; (out/'report.md').write_text(report)
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write(report)
-          if counts['ERRO'] or counts['REVISAR']:
+          if counts['ERRO'] or counts['REVISAR'] or any(r['apple']['status']=='INCONCLUSIVO' for r in rows):
               print('::warning::Auditoria com itens inconclusivos; consulte o relatorio.')
           PY
       - name: Publicar relatorio
