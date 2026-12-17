@@ -361,6 +361,15 @@
       ],
       "versions": [
         {
+          "version": "359.0",
+          "buildVersion": "127764",
+          "date": "2026-12-17T17:15:38Z",
+          "size": 118755003,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1JRDSpcW7Bu3BzV679ULdayWGHPT23hL7/Discord_359.0.ipa?packageRevision=3186b72c65e0a09fd5dc37e0e1225aeaaf13329720e260ee1fa3446b41c58a08&tweak=Astral&tweakVersion=0.27.0&packageLabel=Astral+0.27.0",
+          "localizedDescription": "Trabalhamos arduamente a fim de melhorar o Discord para você. Isso inclui correções de bugs e melhorias de desempenho. Para informações mais detalhadas, acesse o seu perfil no app e role até “Novidades”.",
+          "ipaVersion": "359.0"
+        },
+        {
           "version": "359.0_0.27.0",
           "buildVersion": "127764",
           "size": 118754947,
@@ -495,10 +504,11 @@
           "ipaVersion": "345.0"
         }
       ],
-      "version": "359.0_0.27.0",
-      "size": 118754947,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/1hpKnOAfOzkGW0uG-Bo2K84zo-bxVRZDD/Discord_359.0_0.27.0.ipa",
-      "ipaVersion": "359.0_0.27.0"
+      "version": "359.0",
+      "versionDate": "2026-12-17T17:15:38Z",
+      "size": 118755003,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1JRDSpcW7Bu3BzV679ULdayWGHPT23hL7/Discord_359.0.ipa?packageRevision=3186b72c65e0a09fd5dc37e0e1225aeaaf13329720e260ee1fa3446b41c58a08&tweak=Astral&tweakVersion=0.27.0&packageLabel=Astral+0.27.0",
+      "ipaVersion": "359.0"
     },
     {
       "name": "Documents",
