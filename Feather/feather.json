@@ -975,21 +975,30 @@
       "name": "Facetune",
       "bundleIdentifier": "com.lightricks.Facetune2",
       "developerName": "Lightricks Ltd.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/a6/09/30a60977-07ad-80f5-07ff-863d80003343/AppIconLiquidGlass-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bb/82/d6/bb82d6c0-b561-e9c4-61a6-8b43baa90b3f/AppIconLiquidGlass-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "localizedDescription": "Bem-vindo ao Facetune, onde toda foto entrega tudo.\nSua câmera captura o momento. O Facetune faz ele ficar inesquecível. De retoques rápidos a transformações completas, criamos as ferramentas pra você aparecer exatamente do jeito que quiser.\n\n‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿\n\nPrincipais recursos:\n\nRetoque & acabamento:\n\nSmooth: Deixe a pele naturalmente lisinha removendo imperfeições e detalhes indesejados na hora.\nReshape: Valorize seus traços com ajustes sutis e super naturais.\nWhiten: Deixe seu sorriso mais iluminado e os dentes mais branquinhos (funciona até nos sneakers ).\n\nEstilo & transformação:\n\nHairstyles: Teste mais de 20 penteados — de Sleek Bun a Butterfly Cut e Glam Blowout — sem mexer em um fio de cabelo.\nBeard & Hair: Experimente estilos como Stubble, Hipster, Goatee, Long Beard e muito mais com resultados super realistas.\nMakeup: Aplique maquiagem virtual completa sem compromisso nenhum.\n\nEdição nível profissional:\n\nHeadshots: Transforme qualquer foto em um headshot profissional em segundos com tecnologia AI.\nFilters & Looks: Crie o mood perfeito instantaneamente com filtros e presets prontos em um toque.\nRemove & Vanish: Apague objetos, fundos ou photobombers sem deixar rastros.\nLighting: Tenha iluminação de estúdio em qualquer clique com ferramentas de luz super precisas.\n\nMelhore & finalize:\n\nEnhance: Aumente automaticamente a qualidade das suas fotos com um único toque.\nColour Correction: Corrija e destaque as cores para um resultado vibrante e refinado.\nVideo Editing: Todas as suas ferramentas favoritas para deixar reels e vídeos curtos impecáveis.\n\n‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿‿\n\nPor que Facetune?\nPorque suas fotos merecem combinar com a sua visão. Seja você creator, profissional ou só alguém que gosta de sair bem nas fotos — o Facetune resolve. Sem experiência, sem desculpas.\n\nBaixe. Edite. Poste. Repita.\n\nTermos de uso: https://static.lightricks.com/legal/terms-of-use.pdf\nPolítica de privacidade: https://static.lightricks.com/legal/privacy-policy.pdf",
       "screenshotURLs": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/9d/f5/0e9df571-d421-1ce4-cd13-a7fd42e169ac/a317605a-a469-47fd-99be-63f6b60e9cc6_FT-ASO-BrazilLocalization-5.5-01.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/67/ee/fd67ee22-d5a0-3d9b-7ad8-3826a4859fd1/1ab256ee-85bb-4612-8e84-e31066145d74_FT-ASO-BrazilLocalization-5.5-02.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/e8/38/16e8382d-e94b-176f-4f66-57908674f245/f8dc1536-f043-4b33-acdc-92f8ff3c0dad_FT-ASO-BrazilLocalization-5.5-03.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/26/14/3d2614e3-da5f-0852-bf0b-3df940ef54ca/51448e5e-1f0c-4386-b11f-296551fe5c7a_FT-ASO-BrazilLocalization-5.5-04.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/dd/ca/22ddca16-fde7-a1ee-04da-ccaf62db6603/821ccc1a-fb1a-4400-b7dd-c980e924e703_FT-ASO-BrazilLocalization-5.5-05.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/1a/59/3b1a5979-7f36-5daa-37af-12e0988f742e/0c9fbbab-5423-4303-849b-cd2ec55239cb_FT-ASO-BrazilLocalization-5.5-06.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/cb/da/89cbda4b-8467-0741-e499-651a3371af97/8215bea2-35bb-4a97-a978-b023e88b3e6e_FT-ASO-BrazilLocalization-5.5-07.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/1a/a8/bd1aa8db-f1e5-92a5-6a69-64258aeec38a/cf6c595c-80fe-4ccc-a85e-6404a6989b50_FT-ASO-BrazilLocalization-5.5-08.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/d3/c6/a1d3c69b-6d52-8b7a-3aab-38207c7dfd4d/8981e767-5d36-4b80-9546-fc075a3977d9_FT-ASO-BrazilLocalization-5.5-09.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/1e/59/021e59fa-e7a3-69ae-9c99-6697f19c99af/85d6ada7-5cd2-4309-99b3-d0f2a50ebeac_FT-ASO-BrazilLocalization-5.5-10.jpg/392x696bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/f2/f2/9df2f2ac-d333-5157-5264-989cb7572336/a317605a-a469-47fd-99be-63f6b60e9cc6_FT-ASO-BrazilLocalization-5.5-01.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/f5/d9/36f5d9cc-46a0-48c4-9c8b-ede6564acf14/1ab256ee-85bb-4612-8e84-e31066145d74_FT-ASO-BrazilLocalization-5.5-02.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/fe/f7/72fef792-6a82-27c3-166c-0d683b31fa1c/f8dc1536-f043-4b33-acdc-92f8ff3c0dad_FT-ASO-BrazilLocalization-5.5-03.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/49/fd/2749fd8a-2c96-dd89-874c-245c8e5675a8/51448e5e-1f0c-4386-b11f-296551fe5c7a_FT-ASO-BrazilLocalization-5.5-04.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/2d/69/852d6942-f2ff-31c1-9151-bf9a49bfc4b1/821ccc1a-fb1a-4400-b7dd-c980e924e703_FT-ASO-BrazilLocalization-5.5-05.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/09/44/b80944c9-870a-0c00-ad8d-20d3e35ad03d/0c9fbbab-5423-4303-849b-cd2ec55239cb_FT-ASO-BrazilLocalization-5.5-06.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/69/57/3369577f-d5be-db0e-554c-b30363063c6f/8215bea2-35bb-4a97-a978-b023e88b3e6e_FT-ASO-BrazilLocalization-5.5-07.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/ba/71/b5ba71b2-c553-9bc1-6337-06abdcd44c12/cf6c595c-80fe-4ccc-a85e-6404a6989b50_FT-ASO-BrazilLocalization-5.5-08.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/7e/ee/d67eee21-01e5-5e93-00a9-7ff8f034b8da/8981e767-5d36-4b80-9546-fc075a3977d9_FT-ASO-BrazilLocalization-5.5-09.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/d8/ac/b6d8acf4-46ab-5ef5-c506-4e4da9d01389/85d6ada7-5cd2-4309-99b3-d0f2a50ebeac_FT-ASO-BrazilLocalization-5.5-10.jpg/392x696bb.jpg"
       ],
       "versions": [
+        {
+          "version": "26.43",
+          "buildVersion": "10487",
+          "date": "2026-12-20T09:52:57Z",
+          "size": 407981411,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1_XS-6GPICU7NXVnkHBSPTj83X7SfL6Xf/Facetune_26.43.ipa?packageRevision=d90ffac785e6d8f8d1c049d3e6bb4cc7272faaf2c3cdb8e594940491f2567758&tweak=Facetune+VIP&tweakVersion=1.0&packageLabel=Facetune+VIP+1.0",
+          "localizedDescription": "NOVIDADE: O Calendário do Advento do Facetune\nTodo dia de dezembro chega uma nova surpresa de fim de ano: estilos festivos para iluminação, cabelo, maquiagem, looks e muito mais. Abra uma nova janelinha e dê às suas fotos um brilho extra de festas.",
+          "ipaVersion": "26.43"
+        },
         {
           "version": "26.42",
           "buildVersion": "10462",
@@ -1126,11 +1135,11 @@
           "ipaVersion": "26.29"
         }
       ],
-      "version": "26.42",
-      "versionDate": "2026-12-13T15:40:22Z",
-      "size": 410143287,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/10oEQqVgIFbvIoq_mbj61hHNJB_fb-XXg/Facetune_26.42.ipa?packageRevision=d90ffac785e6d8f8d1c049d3e6bb4cc7272faaf2c3cdb8e594940491f2567758&tweak=Facetune+VIP&tweakVersion=1.0&packageLabel=Facetune+VIP+1.0",
-      "ipaVersion": "26.42"
+      "version": "26.43",
+      "versionDate": "2026-12-20T09:52:57Z",
+      "size": 407981411,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1_XS-6GPICU7NXVnkHBSPTj83X7SfL6Xf/Facetune_26.43.ipa?packageRevision=d90ffac785e6d8f8d1c049d3e6bb4cc7272faaf2c3cdb8e594940491f2567758&tweak=Facetune+VIP&tweakVersion=1.0&packageLabel=Facetune+VIP+1.0",
+      "ipaVersion": "26.43"
     },
     {
       "name": "Flight Tracker + Avião ao Vivo",
