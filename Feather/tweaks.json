@@ -17,12 +17,13 @@
         },
         {
           "name": "Facebook Plus",
-          "currentVersion": "1.1.1",
+          "currentVersion": "1.1.3",
           "knownVersions": [
-            "1.1.1"
+            "1.1.1",
+            "1.1.3"
           ],
-          "currentRevision": "42e3cd64de9cf11fd3daff19a83ee642fd885a87718812d19ba7c4be06c82054",
-          "packageLabel": "Facebook Plus 1.1.1"
+          "currentRevision": "7831330b5a37cda8f7f9a621b518444bcfae8a7c6e3b4b427a4dbd4bf4f6bd07",
+          "packageLabel": "Facebook Plus 1.1.3"
         }
       ]
     },
@@ -43,6 +44,15 @@
           ],
           "currentRevision": "0c33cd8f4383835a4e41444bed31aa4af5f2a89c698c39e9810340613c3f64d0",
           "packageLabel": "MSGPlusX 1.1"
+        },
+        {
+          "name": "Messenger Plus",
+          "currentVersion": "1.0.2",
+          "knownVersions": [
+            "1.0.2"
+          ],
+          "currentRevision": "dc6db17e18977618ca1912997951ddaa69b0447c50cf630c26a005ed1ab5ca7f",
+          "packageLabel": "Messenger Plus 1.0.2"
         }
       ]
     },
@@ -51,7 +61,7 @@
       "addons": [
         {
           "name": "Regram",
-          "currentVersion": "7.3",
+          "currentVersion": "7.4.1",
           "knownVersions": [
             "6.0.1",
             "6.1",
@@ -60,10 +70,11 @@
             "6.4",
             "6.5",
             "7.0",
-            "7.3"
+            "7.3",
+            "7.4.1"
           ],
-          "currentRevision": "f8ddab575d0c93f73fd2f1579b01d6dc018ad22a959ac93eefb2af323b8bc8b1",
-          "packageLabel": "Regram 7.3"
+          "currentRevision": "67bbd8b9376673b19eee1bc67a971590bec6517dd947ec0cc62602c7b4e2151e",
+          "packageLabel": "Regram 7.4.1"
         }
       ]
     },
@@ -78,7 +89,7 @@
             "2.0.4",
             "2.1.1"
           ],
-          "currentRevision": "5e0f1739ed378ee7fb4d7cd3f9b848f37ceae8117171ed891b0723d3ca75f73d",
+          "currentRevision": "c7b92c83e1d2f69c130b10477458125402027c04953e9f689b4567f09681ad6a",
           "packageLabel": "RXTikTok 2.1.1"
         },
         {
@@ -123,12 +134,13 @@
         },
         {
           "name": "NeoFreeBird",
-          "currentVersion": "7.4.0.1",
+          "currentVersion": "7.5.0 (af8776e)",
           "knownVersions": [
-            "7.4.0.1"
+            "7.4.0.1",
+            "7.5.0 (af8776e)"
           ],
-          "currentRevision": "db594e170910fd8fa2d7593c6b80b5101dafa07127244fb3e2abfa7f30ee8d9a",
-          "packageLabel": "NeoFreeBird 7.4.0.1"
+          "currentRevision": "dd18b49093a7d190c8a894effd4f564dcf697809693ec7817ca78bc56c6ec1b5",
+          "packageLabel": "NeoFreeBird 7.5.0 (af8776e)"
         }
       ]
     },
@@ -144,13 +156,14 @@
         },
         {
           "name": "Lead",
-          "currentVersion": "2.0.3",
+          "currentVersion": "2.0.4",
           "knownVersions": [
             "1.4.4",
-            "2.0.3"
+            "2.0.3",
+            "2.0.4"
           ],
-          "currentRevision": "ea27497cccf519aaa3546bb5b70d18a34a5c3451b9365291ad2dc19b2cc991a4",
-          "packageLabel": "Lead 2.0.3"
+          "currentRevision": "14d9f4d488cb83de16896acaf9ed8af1da13ba954a51beaf1b9c97910890133e",
+          "packageLabel": "Lead 2.0.4"
         },
         {
           "name": "iQTele",
@@ -172,7 +185,7 @@
       "addons": [
         {
           "name": "MoesReddit",
-          "currentVersion": "4.7.1",
+          "currentVersion": "4.9.5",
           "knownVersions": [
             "2.4",
             "3.1",
@@ -182,10 +195,11 @@
             "4.5",
             "4.5.1",
             "4.6.1",
-            "4.7.1"
+            "4.7.1",
+            "4.9.5"
           ],
-          "currentRevision": "8617fbeb3c7d9df8d1d93be122bc7332680dfaac915d396fa2d81d102a42bbb5",
-          "packageLabel": "MoesReddit 4.7.1"
+          "currentRevision": "3779bd1dc9715cbea60c5e22e9305fa6b0a2ae0c4df2013197233f3815c781f1",
+          "packageLabel": "MoesReddit 4.9.5"
         }
       ]
     },
@@ -490,13 +504,14 @@
         },
         {
           "name": "Watusi",
-          "currentVersion": "1.1",
+          "currentVersion": "1.2",
           "knownVersions": [
             "1.0.1",
-            "1.1"
+            "1.1",
+            "1.2"
           ],
-          "currentRevision": "4782b8569b1b0e7810ce1de67337efc2dc117da94c65e29676a5c00b0fbea3a7",
-          "packageLabel": "Watusi 1.1"
+          "currentRevision": "5d94d4fc3c9fb8d3b1f489e0b236238a9dafca54b644f6d3edcfc3157477d3e3",
+          "packageLabel": "Watusi 1.2"
         }
       ]
     },
@@ -520,7 +535,7 @@
         },
         {
           "name": "YTKACE",
-          "currentVersion": "1.2.0",
+          "currentVersion": "1.2.2",
           "knownVersions": [
             "0.9.3",
             "1.0.0",
@@ -530,10 +545,11 @@
             "1.1.4",
             "1.1.5",
             "1.1.8",
-            "1.2.0"
+            "1.2.0",
+            "1.2.2"
           ],
-          "currentRevision": "a5d9595978f6f8a8306599d7959ad102622b5888879d1d74d83c03a6c52cc629",
-          "packageLabel": "YTKACE 1.2.0"
+          "currentRevision": "54d8043add1d9f486efb69f6e5aa3274cd2f09e332c9d8b2cc5066e72b697722",
+          "packageLabel": "YTKACE 1.2.2"
         },
         {
           "name": "YTKACE Glass",
@@ -567,6 +583,15 @@
           ],
           "currentRevision": "63fc85e7ed09ba65ba1da584fca620cb1a8dfa58db39d2849bcc6104b2951150",
           "packageLabel": "Unbound 1.13.1"
+        },
+        {
+          "name": "Astral",
+          "currentVersion": "0.31.0",
+          "knownVersions": [
+            "0.31.0"
+          ],
+          "currentRevision": "0e3f9db32fbab24480504e1a974cdd9c717cde723432f42075b343e8dea67f67",
+          "packageLabel": "Astral 0.31.0"
         }
       ]
     },
@@ -628,12 +653,13 @@
         },
         {
           "name": "Lead",
-          "currentVersion": "2.0.3",
+          "currentVersion": "2.0.4",
           "knownVersions": [
-            "2.0.3"
+            "2.0.3",
+            "2.0.4"
           ],
-          "currentRevision": "e3fb8261fbe0e613bd0837f213ec6dad57108dba9e6f8a8c240e92c5f8644779",
-          "packageLabel": "Lead 2.0.3"
+          "currentRevision": "69b61553bb118d46685c0c77eda7f5441374e3a6f63fa356e79cdf3d6d95aa95",
+          "packageLabel": "Lead 2.0.4"
         }
       ]
     },
@@ -676,6 +702,20 @@
           ],
           "currentRevision": "a6851956f405a655bb3b5ab175aa113140d4c810d1fb3eb6a7d7b38a552dd803",
           "packageLabel": "Flight Tracker Pro 1.0"
+        }
+      ]
+    },
+    "com.globo.iG1": {
+      "name": "G1 Portal de Notícias da Globo",
+      "addons": [
+        {
+          "name": "Liquid Glass",
+          "currentVersion": "1.0",
+          "knownVersions": [
+            "1.0"
+          ],
+          "currentRevision": "a7241250cc9ebb5212bc4e16be520a390856672955dcdfca811dec274304d268",
+          "packageLabel": "Liquid Glass 1.0"
         }
       ]
     }
