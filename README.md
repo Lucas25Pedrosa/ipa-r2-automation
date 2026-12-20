@@ -6,6 +6,12 @@ A lógica sensível de armazenamento e geração da source fica em `ipa-r2-core`
 
 > **Estado atual:** o armazenamento principal da IPA Library é o **Google Drive**. O Cloudflare R2/Falcon foi retirado do runtime operacional e permanece apenas como legado/congelado e como fonte do workflow manual de migração. Alguns nomes de arquivos, workflows, repositórios e variáveis ainda contêm `R2` por compatibilidade histórica.
 
+## Como conferir uma publicação
+
+1. Localize o app e a versão em [feather.json](Feather/feather.json). Verifique também o histórico se a versão já foi substituída.
+2. Se a versão estiver ausente, compare a execução de [upload](.github/workflows/ipa-to-r2.yml) com a de [sincronização da source](.github/workflows/feather-source.yml). Um upload concluído pode ainda não aparecer no catálogo.
+3. Para divergências nos dados do tweak, confira [tweaks.json](Feather/tweaks.json) e o [workflow do catálogo](.github/workflows/tweak-catalog.yml). Evite repetir o upload só para corrigir metadados.
+
 ## Arquitetura atual
 
 ```text
@@ -118,6 +124,9 @@ Nenhum fluxo normal de upload, Feather, `/uso`, `/status`, `/del` ou consulta do
 
 | Caminho | Função |
 | --- | --- |
+| [`.github/workflows/feather-description-guard.yml`](.github/workflows/feather-description-guard.yml) | Verifica as descrições quando a source ou a própria validação muda. |
+| [`.github/workflows/watchos-compatibility.yml`](.github/workflows/watchos-compatibility.yml) | Audita a compatibilidade com Apple Watch na source. |
+| [`.github/workflows/whatsapp-duplicates.yml`](.github/workflows/whatsapp-duplicates.yml) | Mantém o fluxo separado de duplicatas do WhatsApp. |
 | `.github/workflows/ipa-to-r2.yml` | Workflow principal de publicação no Google Drive. O nome `IPA to R2` é legado e foi mantido por compatibilidade com o TeraBox. |
 | `.github/workflows/feather-source.yml` | Atualiza/sincroniza `Feather/feather.json` com o `drive_index.json` e aplica metadados de pacote do Injector. |
 | `.github/workflows/migrate-r2-to-drive.yml` | Workflow manual de migração do legado R2/Falcon para Google Drive. Não participa do fluxo normal. |
