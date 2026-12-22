@@ -2820,7 +2820,7 @@
       "name": "TikTok",
       "bundleIdentifier": "com.zhiliaoapp.musically",
       "developerName": "TIKTOK PTE. LTD.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/20/ec/2e20ecc9-1caf-b099-b143-d540af099f78/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/68/66/6f686648-0461-6a4b-03dc-aefd10ff85e1/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "TikTok é uma comunidade de videos global. \n\nCom TikTok criar videos curtos se tornou ainda mais facil. Grave e edite seus próprios videos com nossos efeitos especiais, filtros, stickers e muito mais. Depois é só compartilhar com o mundo seu talento.\n\nAssista a milhões de videos escolhidos especialmente pra você. Uma experiência personalizada, baseada no conteúdo que você assiste, curte e compartilha! Oferecemos, baseados nos seus hábitos de consumo, os vídeos mais relevantes, interessantes e inspiradores. Divirta-se e se inspire em criadores de todo o mundo.Milhões de criadores usam o TikTok diariamente para compartilhar suas histórias e talento. Descubra os melhores videos da internet.\n\nAdicione suas músicas ou sons favoritos aos seus videos, tudo de graça! Adicione emoção ao seu video ao incluir uma trilha. Milhões de trechos musicais e sons estao dispon[iveis na nossa biblioteca. Nós criamos playlists musicais para você com as faixas mais tocadas de todos os gêneros, incluso pop, rock, rap, eletronic, R&B, Country e muito mais.\n\nUse emojis e Filtros 3D \nMais de 100 emojis disponíveis gratuitamente para tornar seu vídeos mais divertido. Descubra um monte de filtros e efeitos de beleza que levarão seu vídeo a um outro patamar!  Ferramentas de edição que te permitem cortar, editar, duplicar, mesclar e duplicar seus videos.  \n■ Filtros de Livestreaming são constantemente atualizados com designs criativos\n■ Video de dança, comédia, vlog, DIY, e esportes prontos para serem assistidos \n\nTenha acesso aos benefícios do LIVE para interagir melhor com os hosts!\nSelecione uma assinatura mensal ou uma com renovação automática para aproveitar os benefícios especiais do LIVE (disponível em regiões limitadas)\n\nObservação: \nSe você se inscrever pela conta da Apple, o pagamento será feito pela conta da AppStore ao confirmar a compra. A assinatura será renovada automaticamente, a menos que essa opção seja desativada com, no mínimo, 24 horas de antecedência ao término do período vigente. A conta receberá uma cobrança pela renovação dentro de 24 horas antes do término do período vigente com o preço do plano selecionado. As assinaturas e renovações automáticas podem ser gerenciadas acessando Configurações da conta após a compra.\n\nTermos de serviço:\nhttps://www.tiktok.com/legal/terms-of-service\n\nPolítica de Privacidade:\nhttps://www.tiktok.com/legal/privacy-policy\n\nTem um feedback? Entre em contato conosco através de: https://www.tiktok.com/legal/report/feedback",
       "screenshotURLs": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/55/0c/ae/550caeb2-5ed6-2826-7453-fa571dc0170b/9be42b01-48b4-405c-b69b-8f13e457af39_img5_5_0_pt-BR.png/392x696bb.png",
@@ -2830,6 +2830,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/0a/95/8b/0a958b31-9007-0880-645d-0a8e191af9ba/0e9eab73-1063-4038-8f05-5ac5f30973a2_img5_5_4_pt-BR.jpg/392x696bb.jpg"
       ],
       "versions": [
+        {
+          "version": "48.3.0",
+          "buildVersion": "483034",
+          "date": "2026-12-22T00:52:48Z",
+          "size": 586221516,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1GpZ7Ca4Cp19HUXL8PTADFzYhbODRlhWb/TikTok_48.3.0.ipa?packageRevision=c7b92c83e1d2f69c130b10477458125402027c04953e9f689b4567f09681ad6a&tweak=RXTikTok&tweakVersion=2.1.1&packageLabel=RXTikTok+2.1.1",
+          "localizedDescription": "Foram eliminados erros para melhorar a experiência.",
+          "ipaVersion": "48.3.0"
+        },
         {
           "version": "48.2.0",
           "buildVersion": "482034",
@@ -2939,11 +2948,11 @@
           "ipaVersion": "46.9.0"
         }
       ],
-      "version": "48.2.0",
-      "versionDate": "2026-12-15T00:43:55Z",
-      "size": 574830891,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/1uzL2iQgEPIwLzD4WpVi9lxZM0CT6T36k/TikTok_48.2.0.ipa?packageRevision=c7b92c83e1d2f69c130b10477458125402027c04953e9f689b4567f09681ad6a&tweak=RXTikTok&tweakVersion=2.1.1&packageLabel=RXTikTok+2.1.1",
-      "ipaVersion": "48.2.0"
+      "version": "48.3.0",
+      "versionDate": "2026-12-22T00:52:48Z",
+      "size": 586221516,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1GpZ7Ca4Cp19HUXL8PTADFzYhbODRlhWb/TikTok_48.3.0.ipa?packageRevision=c7b92c83e1d2f69c130b10477458125402027c04953e9f689b4567f09681ad6a&tweak=RXTikTok&tweakVersion=2.1.1&packageLabel=RXTikTok+2.1.1",
+      "ipaVersion": "48.3.0"
     },
     {
       "name": "WhatsApp",
