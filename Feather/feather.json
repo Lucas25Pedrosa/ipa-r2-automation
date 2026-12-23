@@ -3231,7 +3231,7 @@
       "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "X Corp.",
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/99/d8/e099d857-79d4-9953-5138-c2496707b9e3/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/48/49/d3484936-afa9-2221-710e-468a8ce83cc0/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "localizedDescription": "Bem-vindo ao X, anteriormente conhecido como Twitter, sua praça digital confiável onde as conversas se desenrolam em tempo real e o mundo se conecta por meio de notícias de última hora, eventos ao vivo, podcasts e tudo mais.\n\nSeja você apaixonado por esportes, tecnologia, música ou política, o X é o seu lugar na primeira fila para o que está acontecendo no mundo todo.\n\nO X não é apenas mais um app de rede social, é o destino definitivo para se manter bem informado, compartilhar ideias e construir comunidades. Com o X, você sempre fica por dentro dos tópicos em alta e das notícias de última hora, entregues instantaneamente na sua tela, cruas e sem filtros.\n\nO que você pode fazer no X:\n• Acompanhe notícias de última hora do mundo todo antes de elas virarem manchete e fique à frente com atualizações em tempo real sobre tópicos em alta e conversas virais.\n• Poste seus pensamentos, fotos e vídeos com uma comunidade global. Junte-se a milhões de usuários para moldar o diálogo público em conversas sociais, culturais e políticas.\n• Descubra o Grok, o assistente de IA alimentado por dados em tempo real do X. Você pode pedir ao Grok para resumir notícias em alta, explicar vídeos ou dar mais contexto sobre posts.\n• Transmita vídeo ao vivo ou entre ao vivo com Spaces, nosso recurso de áudio que permite hospedar discussões, fazer entrevistas ou iniciar seu próximo podcast ao vivo. Seja transmitindo um show, um jogo ao vivo ou suas opiniões sobre um tópico quente, o X mantém sua audiência engajada.\n• Assista a vídeos: de notícias de última hora ao vivo e clipes de esportes a podcasts e sessões de jogos que duram até 3 horas. Muitas das vozes líderes mundiais em comédia, jogos, podcasts e política compartilham seu conteúdo no X.\n• Conecte-se e converse em particular com amigos, seguidores, clientes ou colaboradores por meio de Mensagens Diretas.\n• Participe e crie comunidades personalizadas para seus interesses: de notícias de esportes, jogos, entretenimento, cripto, empreendedorismo, tecnologia e mais.\n• Assine o X Premium para desbloquear recursos exclusivos, como o selo azul, visibilidade ampliada, respostas priorizadas, menos anúncios, vídeos mais longos e edição de posts. O X Premium também dá acesso ao compartilhamento de receita para criadores e a capacidade de oferecer conteúdo exclusivo para assinantes.\n\nPor que o X?\nEm um mundo de mudanças constantes, o X é sua fonte em tempo real para ficar à frente, se conectar com pessoas e explorar perspectivas diversas. De notícias de última hora ao vivo e memes em alta a podcasts de ponta e transmissões ao vivo dos seus criadores favoritos, o X reúne tudo em uma experiência social poderosa.\n\nPolítica de Privacidade: https://x.com/privacy\nTermos e Condições: https://x.com/tos",
       "screenshotURLs": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/b6/34/41b6345b-6f18-a9b7-4469-cae1b58947a0/X_01_iPhone__U00b7_pt-br.jpg/320x480bb.jpg",
@@ -3245,6 +3245,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/64/d2/e064d213-54fc-5fa2-f83e-4302f51c67f7/X_09_iPhone__U00b7_pt-br.jpg/320x480bb.jpg"
       ],
       "versions": [
+        {
+          "version": "12.55",
+          "buildVersion": "55",
+          "date": "2026-12-23T18:30:39Z",
+          "size": 303676180,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1ULr-xC_Ux5ZKXpXQadWDl2VVQfNC_vta/X_12.55.ipa?packageRevision=9ecff43476555bf1b71cd20c9722ef6ef2cb3e471bb110cffbdfccfaabee1848&tweak=NeoFreeBird&tweakVersion=7.5.0+%28b549ac7%29&packageLabel=NeoFreeBird+7.5.0+%28b549ac7%29",
+          "localizedDescription": "Fizemos melhorias e resolvemos bugs para aprimorar o X para você.",
+          "ipaVersion": "12.55"
+        },
         {
           "version": "12.54.1",
           "buildVersion": "6",
@@ -3552,11 +3561,11 @@
           "ipaVersion": "12.28"
         }
       ],
-      "version": "12.54.1",
-      "versionDate": "2026-12-22T05:36:22Z",
-      "size": 299335722,
-      "downloadURL": "https://drive.lucaspedrosa.shop/d/1RvM3m6Y6nRj3xtT6s3nu4tS5d-L22QZE/X_12.54.1.ipa?packageRevision=9ecff43476555bf1b71cd20c9722ef6ef2cb3e471bb110cffbdfccfaabee1848&tweak=NeoFreeBird&tweakVersion=7.5.0+%28b549ac7%29&packageLabel=NeoFreeBird+7.5.0+%28b549ac7%29",
-      "ipaVersion": "12.54.1"
+      "version": "12.55",
+      "versionDate": "2026-12-23T18:30:39Z",
+      "size": 303676180,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1ULr-xC_Ux5ZKXpXQadWDl2VVQfNC_vta/X_12.55.ipa?packageRevision=9ecff43476555bf1b71cd20c9722ef6ef2cb3e471bb110cffbdfccfaabee1848&tweak=NeoFreeBird&tweakVersion=7.5.0+%28b549ac7%29&packageLabel=NeoFreeBird+7.5.0+%28b549ac7%29",
+      "ipaVersion": "12.55"
     },
     {
       "name": "YouTube",
