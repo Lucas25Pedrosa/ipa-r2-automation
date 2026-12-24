@@ -17,13 +17,14 @@
         },
         {
           "name": "Facebook Plus",
-          "currentVersion": "1.1.3",
+          "currentVersion": "1.1.4",
           "knownVersions": [
             "1.1.1",
-            "1.1.3"
+            "1.1.3",
+            "1.1.4"
           ],
-          "currentRevision": "7831330b5a37cda8f7f9a621b518444bcfae8a7c6e3b4b427a4dbd4bf4f6bd07",
-          "packageLabel": "Facebook Plus 1.1.3"
+          "currentRevision": "921c3f2659abdd5b110a861ce62c2fd62d8c7357cf1d603857eec0e509f7cbb3",
+          "packageLabel": "Facebook Plus 1.1.4"
         }
       ]
     },
@@ -47,12 +48,13 @@
         },
         {
           "name": "Messenger Plus",
-          "currentVersion": "1.0.2",
+          "currentVersion": "1.0.3",
           "knownVersions": [
-            "1.0.2"
+            "1.0.2",
+            "1.0.3"
           ],
-          "currentRevision": "dc6db17e18977618ca1912997951ddaa69b0447c50cf630c26a005ed1ab5ca7f",
-          "packageLabel": "Messenger Plus 1.0.2"
+          "currentRevision": "659011eabda89e1eb1297c1c54d53ba28138fe7da9d9110628a12081e2b4f581",
+          "packageLabel": "Messenger Plus 1.0.3"
         }
       ]
     },
@@ -134,13 +136,14 @@
         },
         {
           "name": "NeoFreeBird",
-          "currentVersion": "7.5.0 (af8776e)",
+          "currentVersion": "7.5.0 (b549ac7)",
           "knownVersions": [
             "7.4.0.1",
-            "7.5.0 (af8776e)"
+            "7.5.0 (af8776e)",
+            "7.5.0 (b549ac7)"
           ],
-          "currentRevision": "dd18b49093a7d190c8a894effd4f564dcf697809693ec7817ca78bc56c6ec1b5",
-          "packageLabel": "NeoFreeBird 7.5.0 (af8776e)"
+          "currentRevision": "9ecff43476555bf1b71cd20c9722ef6ef2cb3e471bb110cffbdfccfaabee1848",
+          "packageLabel": "NeoFreeBird 7.5.0 (b549ac7)"
         }
       ]
     },
@@ -185,7 +188,7 @@
       "addons": [
         {
           "name": "MoesReddit",
-          "currentVersion": "4.9.5",
+          "currentVersion": "4.10.6",
           "knownVersions": [
             "2.4",
             "3.1",
@@ -196,10 +199,11 @@
             "4.5.1",
             "4.6.1",
             "4.7.1",
-            "4.9.5"
+            "4.9.5",
+            "4.10.6"
           ],
-          "currentRevision": "3779bd1dc9715cbea60c5e22e9305fa6b0a2ae0c4df2013197233f3815c781f1",
-          "packageLabel": "MoesReddit 4.9.5"
+          "currentRevision": "c5d85b622dd7b08a2fac732405b19d80d303e6052f70a00f67798b68bbbfcd87",
+          "packageLabel": "MoesReddit 4.10.6"
         }
       ]
     },
@@ -504,14 +508,15 @@
         },
         {
           "name": "Watusi",
-          "currentVersion": "1.2",
+          "currentVersion": "2.0",
           "knownVersions": [
             "1.0.1",
             "1.1",
-            "1.2"
+            "1.2",
+            "2.0"
           ],
-          "currentRevision": "5d94d4fc3c9fb8d3b1f489e0b236238a9dafca54b644f6d3edcfc3157477d3e3",
-          "packageLabel": "Watusi 1.2"
+          "currentRevision": "341df40d788915acc2d5fdf112ac8308d181258bd72b17e5c8c2ca3084174e78",
+          "packageLabel": "Watusi 2.0"
         }
       ]
     },
@@ -535,7 +540,7 @@
         },
         {
           "name": "YTKACE",
-          "currentVersion": "1.2.2",
+          "currentVersion": "1.3.1",
           "knownVersions": [
             "0.9.3",
             "1.0.0",
@@ -546,10 +551,11 @@
             "1.1.5",
             "1.1.8",
             "1.2.0",
-            "1.2.2"
+            "1.2.2",
+            "1.3.1"
           ],
-          "currentRevision": "54d8043add1d9f486efb69f6e5aa3274cd2f09e332c9d8b2cc5066e72b697722",
-          "packageLabel": "YTKACE 1.2.2"
+          "currentRevision": "c4e266b3a754265e6a95dcfcf26304911d3a63d4156ec7eb85494254f4fc1616",
+          "packageLabel": "YTKACE 1.3.1"
         },
         {
           "name": "YTKACE Glass",
@@ -586,12 +592,13 @@
         },
         {
           "name": "Astral",
-          "currentVersion": "0.31.0",
+          "currentVersion": "0.55.0",
           "knownVersions": [
-            "0.31.0"
+            "0.31.0",
+            "0.55.0"
           ],
-          "currentRevision": "0e3f9db32fbab24480504e1a974cdd9c717cde723432f42075b343e8dea67f67",
-          "packageLabel": "Astral 0.31.0"
+          "currentRevision": "08ab9852aade417e1db5e74ff9801edb93eeca2fed0747cc11f22fbc72051646",
+          "packageLabel": "Astral 0.55.0"
         }
       ]
     },
