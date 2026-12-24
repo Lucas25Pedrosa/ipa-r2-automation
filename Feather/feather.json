@@ -1160,6 +1160,37 @@
       "ipaVersion": "26.43"
     },
     {
+      "name": "fGet",
+      "bundleIdentifier": "com.penguinbit.fastdownload",
+      "developerName": "Alfredo Spadafina",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d7/4d/cf/d74dcfd6-b61a-5756-247a-a8c972849a57/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "localizedDescription": "O fGet é um gerenciador de arquivos completo que oferece:\n\n• Visualização, organização e gerenciamento de qualquer arquivo\n• Downloads multipartes acelerados (com o navegador incluso ou por URL)\n• Acompanhe os downloads em segundo plano com as Atividades ao Vivo\n• Suporte a links espelho\n• Compartilhamento fácil de arquivos entre dispositivos via Wi-Fi\n• Descompactação de arquivos ZIP, 7ZIP, RAR e muito mais\n• Compressão de arquivos em formato ZIP\n• Extração de áudios de arquivos de vídeo\n• Navegador completo integrado para busca rápida de arquivos (com opções de bloqueio de anúncios/pop-ups)\n• Gerenciamento de vários downloads com suporte a pausar/retomar\n• Downloads em segundo plano\n• Compatibilidade total com o compartilhamento de arquivos do iTunes e o app “Arquivos” do iOS 11+\n\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://fget.penguinbitapps.com/page-1.html",
+      "screenshotURLs": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/b7/01/16b70190-4bc8-d828-f31a-a4288615658d/01_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/ad/11/8fad1107-4192-df67-5184-681936127b11/02_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/c4/62/27c462ab-fc96-d499-c96c-5063d807f637/03_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/96/22/3c9622cd-0cb6-6029-d866-adf3b20a30f8/04_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/31/09/89310942-c4b8-eea0-45ed-7fab03332ee2/05_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/67/95/de679594-4050-1fe2-ebe8-b557ce6d7667/06_iPhone_6.7_U2033_Display_en.png/320x480bb.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.8.3",
+          "buildVersion": "148",
+          "date": "2026-12-22T21:37:20Z",
+          "size": 18923425,
+          "downloadURL": "https://drive.lucaspedrosa.shop/d/1SgVz9jO1P7WLEXftaohB2h-NgYUbDTTE/fGet_1.8.3.ipa?packageRevision=be38e9e089ad83d98820d03b76bba4f312257ce1886d66e6a356d29ab8346910&tweak=fGet+Pro&tweakVersion=1.0&packageLabel=fGet+Pro+1.0",
+          "localizedDescription": "Correções de bugs e melhorias na experiência de uso",
+          "ipaVersion": "1.8.3"
+        }
+      ],
+      "version": "1.8.3",
+      "versionDate": "2026-12-22T21:37:20Z",
+      "size": 18923425,
+      "downloadURL": "https://drive.lucaspedrosa.shop/d/1SgVz9jO1P7WLEXftaohB2h-NgYUbDTTE/fGet_1.8.3.ipa?packageRevision=be38e9e089ad83d98820d03b76bba4f312257ce1886d66e6a356d29ab8346910&tweak=fGet+Pro&tweakVersion=1.0&packageLabel=fGet+Pro+1.0",
+      "ipaVersion": "1.8.3"
+    },
+    {
       "name": "Flight Tracker + Avião ao Vivo",
       "bundleIdentifier": "com.iaftt.flightplusfree",
       "developerName": "Impala Studios B.V.",
